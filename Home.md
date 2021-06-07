@@ -1,0 +1,1 @@
+Entropy is a framework for lab management focused primarily on Quantum Computing
