@@ -1,4 +1,5 @@
-# Terms in the Entropy project and what they mean
+
+Terms in the Entropy project and what they mean
 
 
 | Entity      | Description |
